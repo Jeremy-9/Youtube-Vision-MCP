@@ -24,7 +24,7 @@ if (!apiKey) {
 }
 const genAI = new GoogleGenerativeAI(apiKey);
 // Choose the model based on environment variable or default to gemini-1.5-pro
-const modelName = process.env.GEMINI_MODEL_NAME || "gemini-2.0-flash"; // Changed default model
+const modelName = process.env.GEMINI_MODEL_NAME || "gemini-2.5-flash"; // Changed default model
 console.error(`[INFO] Using Gemini model: ${modelName}`);
 const geminiModel = genAI.getGenerativeModel({ model: modelName });
 
